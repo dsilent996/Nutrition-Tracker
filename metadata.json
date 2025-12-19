@@ -1,0 +1,7 @@
+{
+  "name": "Protein Tracker AI",
+  "description": "Calculate protein content in your meal plate using AI-powered image analysis. Just snap a photo of your rice plate and get instant nutritional insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
